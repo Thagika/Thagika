@@ -1,16 +1,25 @@
-## Hi there 👋
+#Thagika Agrajith
 
-<!--
-**Thagika/Thagika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a backend-focused Software Engineer specializing in building scalable, maintainable systems with Java and Spring Boot. I focus on clean architecture, database optimization, and practical problem-solving in my free time i build tools on my own for myself to make my life more convenient.
+Currently a Software Engineering undergraduate at the University of Kelaniya, with 1+ year of enterprise fintech experience working on core banking applications at Hatton National Bank.
 
-Here are some ideas to get you started:
+#Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• **[Learning Management System (LMS)](https://github.com/Thagika/LMS_system):** A backend API built with Java, Spring Boot, and PostgreSQL. Features JWT authentication, role-based access control, streaming file uploads via AWS S3 (emulated with LocalStack), automated integration testing with Testcontainers, and a Dockerized CI/CD pipeline using GitHub Actions.
+
+#Tools I use
+
+• Languages: Java, SQL, Python, C++, JavaScript
+• Backend & Web: Spring Boot, Spring Security, REST APIs, React, Tailwind CSS
+• Databases: PostgreSQL, Oracle, MySQL
+• DevOps & Testing: Docker, GitHub Actions, AWS (S3/LocalStack), Maven, JUnit, Testcontainers
+
+#Now
+
+Refining my LMS backend architecture, expanding automated test coverage, and actively looking for Software Engineer roles where I can contribute to high-impact backend systems while building a local clould storage system to backup all the data of devices of my home to one hard drive.
+
+Contact
+
+• **[LinkedIn](www.linkedin.com/in/thagika-agrajith)**
+• **[LeetCode](https://leetcode.com/u/Thagika/)**
+• **[Email](thagika.agrajith@gmail.com): thagika.agrajith@gmail.com**
